@@ -1,0 +1,440 @@
+/*=========================================
+        LARGE LAPTOP
+=========================================*/
+
+@media (max-width:1200px){
+
+.container{
+
+    width:95%;
+
+}
+
+.hero-grid{
+
+    gap:50px;
+
+}
+
+.hero-content h1{
+
+    font-size:4rem;
+
+}
+
+.about-wrapper{
+
+    grid-template-columns:330px 1fr;
+
+    gap:50px;
+
+}
+
+.skills-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.projects-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.certificate-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+/*=========================================
+            TABLET
+=========================================*/
+
+@media (max-width:992px){
+
+section{
+
+    padding:90px 0;
+
+}
+
+/*-------------------------
+        NAVBAR
+--------------------------*/
+
+.nav-links{
+
+    position:fixed;
+
+    top:80px;
+
+    right:-100%;
+
+    width:280px;
+
+    height:calc(100vh - 80px);
+
+    background:#fff;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:flex-start;
+
+    align-items:flex-start;
+
+    padding:40px;
+
+    gap:25px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.nav-links.active{
+
+    right:0;
+
+}
+
+#menuBtn{
+
+    display:flex;
+
+}
+
+/*-------------------------
+        HERO
+--------------------------*/
+
+.hero{
+
+    padding-top:150px;
+
+}
+
+.hero-grid{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+}
+
+.hero-content{
+
+    order:2;
+
+}
+
+.hero-image{
+
+    order:1;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+}
+
+.social-icons{
+
+    justify-content:center;
+
+}
+
+.image-card{
+
+    width:360px;
+
+}
+
+/*-------------------------
+        ABOUT
+--------------------------*/
+
+.about-wrapper{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+}
+
+.about-image{
+
+    max-width:350px;
+
+    margin:auto;
+
+}
+
+.about-info{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+/*-------------------------
+        JOURNEY
+--------------------------*/
+
+.journey-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+/*-------------------------
+        STATS
+--------------------------*/
+
+.stats-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+/*-------------------------
+        CONTACT
+--------------------------*/
+
+.contact-wrapper{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+/*=========================================
+            MOBILE DEVICES
+=========================================*/
+
+@media (max-width:768px){
+
+    section{
+        padding:80px 0;
+    }
+
+    .section-heading h2{
+        font-size:2.3rem;
+    }
+
+    .section-heading p{
+        font-size:.95rem;
+    }
+
+    /* HERO */
+
+    .hero{
+        padding-top:130px;
+    }
+
+    .hero-content h1{
+        font-size:3rem;
+    }
+
+    .hero-content h2{
+        font-size:1.5rem;
+    }
+
+    .hero-content blockquote{
+        font-size:1.6rem;
+    }
+
+    .image-card{
+        width:300px;
+    }
+
+    /* Floating Cards */
+
+    .floating-card{
+        padding:10px 14px;
+        font-size:.85rem;
+    }
+
+    .card-one{
+        left:-15px;
+    }
+
+    .card-two{
+        right:-15px;
+    }
+
+    .card-three{
+        left:20px;
+    }
+
+    /* About */
+
+    .about-info{
+        grid-template-columns:1fr;
+    }
+
+    /* Skills */
+
+    .skills-grid{
+        grid-template-columns:1fr;
+    }
+
+    /* Education */
+
+    .timeline::before{
+        left:18px;
+    }
+
+    .timeline-item{
+        gap:18px;
+    }
+
+    .timeline-dot{
+        width:40px;
+        height:40px;
+        border-width:4px;
+    }
+
+    /* Projects */
+
+    .projects-grid{
+        grid-template-columns:1fr;
+    }
+
+    /* Certificates */
+
+    .certificate-grid{
+        grid-template-columns:1fr;
+    }
+
+    /* Footer */
+
+    .footer-menu{
+        flex-direction:column;
+        gap:16px;
+    }
+
+}
+
+/*=========================================
+        SMALL MOBILE DEVICES
+=========================================*/
+
+@media (max-width:576px){
+
+    .container{
+        width:92%;
+    }
+
+    .navbar{
+        height:72px;
+    }
+
+    .logo{
+        font-size:1.6rem;
+    }
+
+    .hero-content h1{
+        font-size:2.5rem;
+    }
+
+    .hero-content h2{
+        font-size:1.3rem;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+    }
+
+    .hero-buttons .btn{
+        width:100%;
+    }
+
+    .social-icons{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .image-card{
+        width:260px;
+        padding:12px;
+    }
+
+    .floating-card{
+        display:none;
+    }
+
+    .stats-grid{
+        grid-template-columns:1fr;
+    }
+
+    .project-links{
+        flex-direction:column;
+    }
+
+    .project-links .btn{
+        width:100%;
+    }
+
+    .contact-form{
+        padding:25px;
+    }
+
+    .info-item{
+        padding:18px;
+    }
+
+    .footer-logo{
+        font-size:2rem;
+    }
+
+}
+
+/*=========================================
+        EXTRA SMALL DEVICES
+=========================================*/
+
+@media (max-width:380px){
+
+    .hero-content h1{
+        font-size:2.1rem;
+    }
+
+    .section-heading h2{
+        font-size:2rem;
+    }
+
+    .btn{
+        padding:14px 22px;
+        font-size:.9rem;
+    }
+
+    .image-card{
+        width:220px;
+    }
+
+    .contact-form{
+        padding:20px;
+    }
+
+}
+
+/*=========================================
+        LANDSCAPE MOBILE
+=========================================*/
+
+@media (max-height:500px) and (orientation:landscape){
+
+    .hero{
+        min-height:auto;
+        padding:150px 0 80px;
+    }
+
+}
